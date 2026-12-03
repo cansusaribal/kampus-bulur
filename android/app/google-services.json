@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "929790739622",
+    "project_id": "kampus-bulur",
+    "storage_bucket": "kampus-bulur.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:929790739622:android:119a82804a63fa07f06067",
+        "android_client_info": {
+          "package_name": "com.example.kampus_bulur"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7dfeYXWJ3KNLjAGrWsShlA4YxL_-7_i0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
